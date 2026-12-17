@@ -37,13 +37,9 @@ Make the window at least **78 × 22** characters. That's it.
 
 ## 🧩 Meet the pieces
 
-```
-     ▄███▄          ███████           ▄█▄
-    ███████         ███████          █████
-      ███           ███████         ███████
-
-      WOOD           BRICK            BOMB
-```
+<div align="center">
+<img src="docs/howto.png" alt="The three pieces: wood, brick and bomb" width="760">
+</div>
 
 | | Piece | What it does |
 |---|---|---|
