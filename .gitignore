@@ -1,0 +1,8 @@
+# keep the source code OUT of this public repository
+*.go
+go.mod
+go.sum
+PRIVATE-source/
+*.exe
+tenebrae
+tenebrae-*
